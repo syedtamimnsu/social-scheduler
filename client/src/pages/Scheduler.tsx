@@ -1,5 +1,5 @@
 
-const Sheduler = () => {
+const Scheduler = () => {
 return (
     <div>
     
@@ -7,4 +7,4 @@ return (
 )
 }
 
-export default Sheduler
+export default Scheduler
